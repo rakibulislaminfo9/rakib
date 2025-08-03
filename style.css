@@ -1,0 +1,94 @@
+
+body{
+    background-color: rgb(16, 16, 37);
+}
+
+nav{
+   
+}
+
+.name{
+    color: rgb(6, 241, 57);
+    margin-left: 200px;
+}
+
+nav ul{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 800px;
+    font-size: 1.5rem;
+}
+
+ul li{
+    list-style: none;
+   padding-right: 80px;
+    
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+    transition: calc(0.5s);
+}
+
+ul li a:HOVER{
+    color: rgb(6, 241, 57);
+}
+
+
+.contain{
+display: flex;
+
+    justify-content: space-between;
+    color: white;
+    /* width: 800px; */
+    margin-top: 300px;
+    /* margin-left: 200px; */
+ 
+}
+
+.main-con{
+    width: 800px;
+     margin-left: 200px;
+}
+
+.contain h1{
+    margin-bottom: 80px;
+}
+
+button{
+    background-color: rgb(6, 241, 57);
+    width: 130px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    /* margin-left: 100PX; */
+       box-shadow: 0px 0px 20px rgb(6, 241, 57);
+    margin-top: 10PX;
+    transition: 0.5s;
+}
+
+button:hover{
+    
+    color: white;
+    background-color: rgb(16, 16, 37);
+    border: 1px solid  rgb(6, 241, 57);
+ 
+}
+.photo img{
+    /* width: 700px; */
+    height: 500px;
+    /* margin-left: 500px; */
+    margin-right: 100px;
+    border-radius: 700px;
+    border: ;
+     box-shadow: 0px 0px 50px rgb(6, 241, 57);
+
+
+
+}
+
+.photo img:hover{
+         box-shadow: 0px 0px 50px rgb(241, 186, 6);
+}
